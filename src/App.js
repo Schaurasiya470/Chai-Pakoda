@@ -30,7 +30,7 @@ export default function App() {
       setCurrent((prev) => (prev + 1) % images.length);
     }, 3000);
     return () => clearInterval(interval);
-  }, []);
+  }, [images.length]);
 
   return (
     <div className="bg-gray-900 text-white min-h-screen">
